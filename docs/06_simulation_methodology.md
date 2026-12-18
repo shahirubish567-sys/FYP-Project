@@ -30,6 +30,8 @@ The proposed simulation system consists of the following major subsystems:
 4. Motor controller and inverter.
 5. Lithium-ion battery model.
 6. Performance monitoring and data analysis.
+<img width="918" height="499" alt="image" src="https://github.com/user-attachments/assets/fca9db77-9551-42da-beac-35930d0ba509" />
+
 
 The driving cycle provides the reference vehicle speed. The vehicle dynamics model determines the required tractive force and corresponding motor torque.
 
